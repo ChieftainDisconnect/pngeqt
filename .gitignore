@@ -1,0 +1,82 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+
+# AutoResearch runtime state
+.autoresearch/
+.autoresearch-archives/
+
+# Working research files are created from tracked templates on install.
+autoresearch.config.json
+.trade-foundry-workspace
+setup.answers.json
+research/trade-long/strategy.ts
+research/trade-long/strategy.md
+research/trade-long/hypothesis.md
+research/trade-long/falsifications.md
+research/trade-long/falsifications-global.md
+
+# Market data and generated training inputs stay local.
+# See SETUP.md: pnpm run market:import && pnpm run generate-training
+db/
+research/trade-long/training-data/
+sandbox/
+.opencode
+.strategy-before.ts
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+.cache/
+__pycache__
+*.py[cod]
+.venv/
+# Optional local model downloads (normal Hugging Face cache is outside the repo).
+.huggingface/
+models/
+*.safetensors
+*.pt
+*.pth
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor and IDE files
+.claude/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.#*
+*.bak
+*.orig
+
+# Package manager debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Generated hypothesis lineages contain private research.
+research/trade-long/hypotheses/
+
+# Private immutable validation evidence and draft data
+.validation/
